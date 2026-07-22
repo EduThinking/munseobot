@@ -1,0 +1,6 @@
+{
+  "name": "문서 정리봇",
+  "description": "AI 기반 스마트 문서 정리 및 요약 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
